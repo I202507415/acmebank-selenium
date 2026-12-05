@@ -8,7 +8,7 @@ import io.cucumber.java.es.Entonces;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
-
+import io.cucumber.java.After;
 import java.nio.file.Paths;
 import java.time.Duration;
 
@@ -72,4 +72,12 @@ public class LoginSteps {
 
         Thread.sleep(5000);
     }
+
+    @After
+    public void cerrarSesion() {
+        if (driver != null) {
+            driver.quit();
+        }
+    }
+
 }
