@@ -18,3 +18,8 @@ Característica: Inicio de sesión en ACME Bank
     Y ingresa la contraseña "00000"
     Y hace clic en el boton Login
     Entonces debe visualizar el mensaje "Credenciales inválidas"
+
+  Escenario: Campos vacios
+    Dado que el usuario abre la pagina de ACME Bank
+    Cuando hace clic en el boton Login
+    Entonces debe visualizar el mensaje "Todos los campos son obligatorios"
